@@ -1,0 +1,13 @@
+# Data files (500MB+ culprits)
+data/
+*.csv
+keras_tuner_dir/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+
+# OS
+Thumbs.db
